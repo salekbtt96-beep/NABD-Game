@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#070b16"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="نَبض">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/icon-192.png"><link rel="stylesheet" href="style.css"><title>نَبض | NABD</title>
+</head>
+<body>
+<main class="app">
+<header class="topbar"><div class="brand"><i></i> نَبض</div><div class="top-actions"><span id="headerLevel">المستوى 01</span><button id="soundBtn" class="icon-btn" aria-label="الصوت">♫</button></div></header>
+
+<section id="home" class="screen home">
+ <div class="logo-orb"><span></span><i></i></div><p class="eyebrow">اصنع إيقاعك</p><h1>كل ضغطة<br><em>تصنع نغمة</em></h1>
+ <p class="intro">اقترب من النبض، واضغط في اللحظة المناسبة لتؤلف لحنك الخاص.</p>
+ <button id="playBtn" class="primary">ابدأ اللعب <b>←</b></button>
+ <button id="levelsBtn" class="link-btn">اختيار المرحلة</button>\n <button id="dailyBtn" class="link-btn">التحدي اليومي ✦</button>\n <button id="settingsBtn" class="link-btn">الأنماط الموسيقية والإعدادات</button>
+ <button id="melodiesBtn" class="link-btn">ألحاني المحفوظة</button>
+ <p class="small-note">المس الشاشة أو استخدم زر المسافة</p>
+</section>
+
+<section id="levels" class="screen hidden">
+ <div class="section-head"><button class="back-btn" data-back="home">→</button><div><p class="eyebrow">رحلتك الموسيقية</p><h2>اختيار المرحلة</h2></div></div>
+ <div id="levelGrid" class="level-grid"></div>
+</section>
+
+<section id="game" class="screen game hidden">
+ <div class="game-head"><div><small id="levelName">الأساسيات</small><strong id="gameStatus">استعد للإيقاع</strong></div><button id="pauseBtn" class="ghost">إيقاف Ⅱ</button></div>
+ <div class="arena-wrap"><canvas id="arena"></canvas><div id="feedback" class="feedback"></div><div id="countdown" class="countdown hidden"></div></div>
+ <div class="game-foot"><span>النقاط <b id="score">0</b></span><span>الكومبو <b id="combo">×1</b></span><span>الأخطاء <b id="misses">0/3</b></span></div>
+ <p class="tap-hint">اضغط عند وصول النبضة إلى الحلقة</p>
+</section>
+
+<section id="result" class="screen result hidden">
+ <div class="result-symbol">♫</div><p class="eyebrow">اكتمل الإيقاع</p><h2 id="resultTitle">أحسنت!</h2>
+ <div class="score-large"><b id="finalScore">0</b><small>نقطة</small></div>
+ <div id="stars" class="stars">☆☆☆</div>
+ <div class="result-grid"><div><b id="finalAccuracy">0%</b><small>الدقة</small></div><div><b id="finalCombo">×1</b><small>أفضل كومبو</small></div><div><b id="finalNotes">0</b><small>النغمات</small></div></div>
+ <div class="result-actions"><button id="replayMelody" class="secondary">استمع إلى لحني ♫</button><button id="saveMelody" class="secondary">احفظ اللحن</button></div>
+ <button id="nextBtn" class="primary">المرحلة التالية ←</button><button id="retryBtn" class="link-btn">إعادة المرحلة</button><button id="homeBtn" class="link-btn">الرئيسية</button>
+</section>
+
+<section id="settings" class="screen hidden">
+ <div class="section-head"><button class="back-btn" data-back="home">→</button><div><p class="eyebrow">اختر صوتك</p><h2>الأنماط الموسيقية</h2></div></div>
+ <p class="intro">النمط يغيّر لون النغمات وطابعها الصوتي دون تغيير طريقة اللعب.</p>
+ <div id="styleOptions" class="style-options"></div>
+ <p class="small-note">يُحفظ اختيارك على هذا الجهاز.</p>
+</section>
+<section id="melodies" class="screen hidden">
+ <div class="section-head"><button class="back-btn" data-back="home">→</button><div><p class="eyebrow">إبداعاتك</p><h2>ألحاني المحفوظة</h2></div></div>
+ <div id="melodyList" class="melody-list"></div>
+</section>
+<footer>نَبض <span>•</span> إصدار تجريبي 02</footer>
+</main><script src="app.js"></script>
+</body></html>
